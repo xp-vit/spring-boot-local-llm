@@ -1,0 +1,1307 @@
+[
+  {
+    "model": "llama3.1:8b-instruct-q4_K_M",
+    "load_ms": 4177.316111,
+    "cold_wall_ms": 5293.038129806519,
+    "cold_prompt_eval_ms": 150.122,
+    "cold_first_resp_tokens": 61,
+    "vram_delta_mib": 5141,
+    "ollama_ps": "llama3.1:8b-instruct-q4_K_M    46e0c10c039e    5.3 GB    100% GPU     4096       4 minutes from now    ",
+    "status": "OK",
+    "gen_tok_per_s": 64.0,
+    "prompt_tok_per_s": 3185.6,
+    "parse_rate": "20/20",
+    "accuracy_naive": "9/20",
+    "accuracy_naive_pct": 45.0,
+    "preds_naive": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "HEALTHCARE",
+        "ok": false
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      }
+    ],
+    "accuracy_guided": "20/20",
+    "accuracy_guided_pct": 100.0,
+    "preds_guided": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "load_ms": 2906.408633,
+    "cold_wall_ms": 4088.6783599853516,
+    "cold_prompt_eval_ms": 126.989,
+    "cold_first_resp_tokens": 75,
+    "vram_delta_mib": 4816,
+    "ollama_ps": "mistral:7b-instruct-v0.3-q4_K_M    6577803aa9a0    5.0 GB    100% GPU     4096       4 minutes from now    ",
+    "status": "OK",
+    "gen_tok_per_s": 70.4,
+    "prompt_tok_per_s": 4084.3,
+    "parse_rate": "20/20",
+    "accuracy_naive": "15/20",
+    "accuracy_naive_pct": 75.0,
+    "preds_naive": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "DINING",
+        "ok": false
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ],
+    "accuracy_guided": "20/20",
+    "accuracy_guided_pct": 100.0,
+    "preds_guided": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "load_ms": 3622.34947,
+    "cold_wall_ms": 4624.507188796997,
+    "cold_prompt_eval_ms": 146.37,
+    "cold_first_resp_tokens": 56,
+    "vram_delta_mib": 4639,
+    "ollama_ps": "qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    100% GPU     4096       4 minutes from now    ",
+    "status": "OK",
+    "gen_tok_per_s": 66.9,
+    "prompt_tok_per_s": 3235.4,
+    "parse_rate": "20/20",
+    "accuracy_naive": "10/20",
+    "accuracy_naive_pct": 50.0,
+    "preds_naive": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "HEALTHCARE",
+        "ok": false
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "HEALTHCARE",
+        "ok": false
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "SHOPPING",
+        "ok": false
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "HEALTHCARE",
+        "ok": false
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      }
+    ],
+    "accuracy_guided": "20/20",
+    "accuracy_guided_pct": 100.0,
+    "preds_guided": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "gemma2:9b-instruct-q4_K_M",
+    "load_ms": 5189.359521,
+    "cold_wall_ms": 8529.625654220581,
+    "cold_prompt_eval_ms": 326.768,
+    "cold_first_resp_tokens": 72,
+    "vram_delta_mib": 5620,
+    "ollama_ps": "gemma2:9b-instruct-q4_K_M    c20bec88025f    6.7 GB    21%/79% CPU/GPU    4096       4 minutes from now    ",
+    "status": "OK",
+    "gen_tok_per_s": 23.7,
+    "prompt_tok_per_s": 567.9,
+    "parse_rate": "20/20",
+    "accuracy_naive": "17/20",
+    "accuracy_naive_pct": 85.0,
+    "preds_naive": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "RENT",
+        "ok": false
+      }
+    ],
+    "accuracy_guided": "20/20",
+    "accuracy_guided_pct": 100.0,
+    "preds_guided": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+    "load_ms": 2190.328058,
+    "cold_wall_ms": 2952.9073238372803,
+    "cold_prompt_eval_ms": 119.606,
+    "cold_first_resp_tokens": 74,
+    "vram_delta_mib": 3939,
+    "ollama_ps": "phi3.5:3.8b-mini-instruct-q4_K_M    570961596984    4.0 GB    100% GPU     4096       4 minutes from now    ",
+    "status": "OK",
+    "gen_tok_per_s": 113.9,
+    "prompt_tok_per_s": 7195.3,
+    "parse_rate": "20/20",
+    "accuracy_naive": "5/20",
+    "accuracy_naive_pct": 25.0,
+    "preds_naive": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "RENT",
+        "ok": false
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "HEALTHCARE",
+        "ok": false
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "RENT",
+        "ok": false
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "RENT",
+        "ok": false
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "TRANSPORT",
+        "ok": false
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "GROCERIES",
+        "ok": false
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "ENTERTAINMENT",
+        "ok": false
+      }
+    ],
+    "accuracy_guided": "20/20",
+    "accuracy_guided_pct": 100.0,
+    "preds_guided": [
+      {
+        "line": "POS PURCHASE WHOLE FOODS MKT #123 AUSTIN",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "SQ *BLUE BOTTLE COFFEE 2026-07-15 $6.75",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "UBER *TRIP 2026-07-13 HELP.UBER.COM $23.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "ACH DEBIT PACIFIC GAS ELECTRIC WEB PMT 2",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "RENTCAFE MONTHLY RENT 2026-07-01 $2150.0",
+        "gold": "RENT",
+        "pred": "RENT",
+        "ok": true
+      },
+      {
+        "line": "CVS/PHARMACY #4821 2026-07-09 $37.88",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "NETFLIX.COM 2026-07-05 $22.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "AMAZON.COM*RT4F92 AMZN.COM/BILL WA 2026-",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      },
+      {
+        "line": "DIRECT DEPOSIT ACME CORP PAYROLL 2026-07",
+        "gold": "INCOME",
+        "pred": "INCOME",
+        "ok": true
+      },
+      {
+        "line": "TRADER JOE'S #402 2026-07-11 $61.14",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "CHIPOTLE 2401 2026-07-16 $14.28",
+        "gold": "DINING",
+        "pred": "DINING",
+        "ok": true
+      },
+      {
+        "line": "LYFT *RIDE THU 2AM 2026-07-14 $19.85",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "COMCAST XFINITY INTERNET 2026-07-08 $79.",
+        "gold": "UTILITIES",
+        "pred": "UTILITIES",
+        "ok": true
+      },
+      {
+        "line": "SHELL OIL 57442198 2026-07-13 $52.60",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "SPOTIFY USA 2026-07-04 $11.99",
+        "gold": "ENTERTAINMENT",
+        "pred": "ENTERTAINMENT",
+        "ok": true
+      },
+      {
+        "line": "QUEST DIAGNOSTICS 2026-07-07 $128.00",
+        "gold": "HEALTHCARE",
+        "pred": "HEALTHCARE",
+        "ok": true
+      },
+      {
+        "line": "SAFEWAY #1523 2026-07-10 $93.47",
+        "gold": "GROCERIES",
+        "pred": "GROCERIES",
+        "ok": true
+      },
+      {
+        "line": "DELTA AIR 0062184417729 2026-07-06 $312.",
+        "gold": "TRANSPORT",
+        "pred": "TRANSPORT",
+        "ok": true
+      },
+      {
+        "line": "VENMO PAYMENT TO JOHN SMITH 2026-07-14 $",
+        "gold": "OTHER",
+        "pred": "OTHER",
+        "ok": true
+      },
+      {
+        "line": "BEST BUY #298 2026-07-12 $429.99",
+        "gold": "SHOPPING",
+        "pred": "SHOPPING",
+        "ok": true
+      }
+    ]
+  }
+]
